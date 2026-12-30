@@ -7,6 +7,6 @@ I build compliance systems that enforce controls deterministically, emit cryptog
 - **Operational Safety:** Human-in-the-loop (HITL) auto-remediation workflows—no silent drift mutations or unapproved production changes.
 - **AI Governance:** Operationalizing NIST AI RMF, ISO/IEC 42001, AIUC-1, and OWASP Top 10 for LLM & Agentic Applications.
 
-**Proof Pack:** `multicloud-compliance-proof-pack` *(in progress)* · **Trade-Off ADRs:** `docs/adr/` *(in progress)*
+**Proof Pack:** [multicloud-compliance-proof-pack](https://github.com/sysad-akinwale/multicloud-compliance-proof-pack) · **Trade-Off ADRs:** [docs/adr/](https://github.com/sysad-akinwale/multicloud-compliance-proof-pack/tree/main/docs/adr)
 
 Dallas, TX · CISM · CISA · Security+ CE · AWS CCP · sysad.akinwale@gmail.com
